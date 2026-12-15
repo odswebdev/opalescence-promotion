@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Профессиональная гигиена зубов и отбеливание Opalescence по специальной цене. Запишитесь в стоматологическую клинику.">
+  <title>Профессиональная гигиена зубов + отбеливание системой Opalescence</title>
+  <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+        <div class="hero__photo">
+          <img class="hero__image" src="assets/img/hero-smile.webp" alt="Зубная щётка и модель зуба на фоне улыбки" />
+        </div>
+        <div class="hero__copy">
+          <h1 class="hero__title" id="hero-title">Акция</h1>
+          <p class="hero__lead">
+            Профессиональная гигиена зубов + отбеливание системой Opalescence всего&nbsp;за&nbsp;<strong class="hero__emphasis">9900&nbsp;руб.</strong>
+          </p>
+          <p class="hero__fine-print">
+            Срок действия акции с <strong>01.12.2013 г.</strong> до <strong>01.01.2014 г.</strong>
+          </p>
+          <a class="button button--outline hero__cta" href="#request">
+            Сделайте свою улыбку неотразимой и<br> привлекательной
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 12h15m-6-6 6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+        <aside class="request-card" id="request" aria-labelledby="request-title">
+          <h2 class="request-card__title" id="request-title">
+            Участвовать в акции
+          </h2>
+          <p class="request-card__description">
+            Для того чтобы принять участие в акции позвоните нам:<br> (812) 123-45-67 или оставьте ваш телефон:
+          </p>
+          <form class="request-form" id="lead-form" novalidate>
+            <div class="request-form__field">
+              <input class="request-form__input" id="name" name="name" type="text" placeholder="Имя Фамилия" autocomplete="name" aria-describedby="name-error" required minlength="2">
+              <span class="request-form__error" id="name-error" role="alert" hidden></span>
+            </div>
+            <div class="request-form__field">
+              <input class="request-form__input" id="phone" name="phone" type="tel" placeholder="Контактный телефон" autocomplete="tel" aria-describedby="phone-error" required>
+              <span class="request-form__error" id="phone-error" role="alert" hidden></span>
+            </div>
+            <button class="button button--red request-form__submit" type="submit">
+              Отправить заявку
+            </button>
+          </form>
+          <div class="form-success" role="status" aria-live="polite" hidden>
+            <span class="form-success__icon">✓</span>
+            <strong class="form-success__title">Заявка отправлена!</strong>
+            <span class="form-success__message">Мы скоро вам перезвоним.</span>
+          </div>
+        </aside>
+      </section>
+
+      <div class="page-content container">
+        <div class="page-content__left-column">
+          <section class="offer-details section" aria-labelledby="opalescence-benefits-title">
+            <div class="offer-details__cards">
+              <article class="offer-details__card offer-details__card--benefits">
+                <h2 class="offer-details__title" id="opalescence-benefits-title">Преимущества Opalescence:</h2>
+                <ul class="offer-details__checks">
+                  <li class="offer-details__check">
+                    Безопасность.
+                  </li>
+                  <li class="offer-details__check">
+                    Нейтральный рН геля не изменяет структуру зуба.
+                  </li>
+                  <li class="offer-details__check">
+                    Вода в составе геля не допускает обезвоживания зуба.
+                  </li>
+                  <li class="offer-details__check">
+                    Защита десен
+                  </li>
+                  <li class="offer-details__check">
+                    Содержание фторидов уменьшает риск возникновения кариеса.
+                  </li>
+                  <li class="offer-details__check">
+                    Быстрый и стойкий результат.
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </section>
+          <section class="specialists section" aria-labelledby="doctors-title">
+            <div class="specialists__panel">
+              <h2 class="specialists__title" id="doctors-title">
+                Наши специалисты
+              </h2>
+              <div class="doctor-slider">
+                <button class="doctor-slider__arrow doctor-slider__arrow--prev" type="button" aria-label="Переместить карточки специалистов влево">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 12H5m6 6-6-6 6-6" />
+                  </svg>
+                </button>
+                <div class="doctor-slider__track" aria-live="polite">
+                  <figure class="doctor-slider__slide">
+                    <img class="doctor-slider__portrait" src="assets/img/demenkova-slider.webp" alt="Портрет стоматолога Ольги Сергеевны Деменковой" loading="lazy">
+                    <figcaption class="doctor-slider__name">Деменкова Ольга Сергеевна</figcaption>
+                  </figure>
+                  <figure class="doctor-slider__slide">
+                    <img class="doctor-slider__portrait"
+                      src="assets/img/lukanova-slider.webp"
+                      alt="Портрет стоматолога Ольги Ивановны Лукановой"
+                      loading="lazy"
+                    >
+                    <figcaption class="doctor-slider__name">Луканова Ольга Ивановна</figcaption>
+                  </figure>
+                </div>
+                <button class="doctor-slider__arrow doctor-slider__arrow--next" type="button" aria-label="Переместить карточки специалистов вправо">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15m-6-6 6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="page-content__middle-column">
+          <section class="offer-details__card offer-details__card--included" aria-labelledby="included-title">
+            <h2 class="offer-details__title" id="included-title">В стоимость входит</h2>
+            <ul class="offer-details__checks">
+              <li class="offer-details__check">
+                профессиональная чистка зубов
+              </li>
+              <li class="offer-details__check">
+                отбеливание зубов системой Opalescence
+              </li>
+            </ul>
+          </section>
+          <section class="reviews section" aria-labelledby="reviews-title">
+            <h2 class="reviews__title" id="reviews-title">
+              Отзывы о чистке зубов
+            </h2>
+            <div class="reviews__window">
+              <div class="reviews__list">
+                <article class="reviews__item">
+                  <a class="reviews__link" href="#">Сегодня была в вашей клинике, мне провели процедуру по снятию зубных отложений.</a>
+                </article>
+                <article class="reviews__item">
+                  <a class="reviews__link" href="#">В субботу была на чистке зубов (камни, налёт).</a>
+                </article>
+              </div>
+            </div>
+          </section>
+        </div>
+        <section class="benefits" aria-labelledby="benefits-title">
+          <div class="benefits__inner">
+            <h2 class="benefits__title" id="benefits-title">Наши преимущества</h2>
+            <div class="benefits__list">
+              <article class="benefits__item">
+                <span class="benefits__icon">
+                  <svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M16 2.5v3M8.8 4.6l1.5 2.5M23.2 4.6l-1.5 2.5M3.2 10l2.8 1M28.8 10l-2.8 1" />
+                    <path d="M6.8 24 8 13.8A5 5 0 0 1 13 9.3h6a5 5 0 0 1 5 4.5L25.2 24" />
+                    <rect x="3.5" y="24" width="25" height="4.5" rx="1.5" />
+                    <path d="M16 13.2v4.8" stroke-width="2.1" />
+                    <circle cx="16" cy="20.9" r="1.15" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <div>
+                  <p class="benefits__item-description">
+                    Гарантированное получение помощи при острой боли в день обращения
+                  </p>
+                </div>
+              </article>
+              <article class="benefits__item">
+                <span class="benefits__icon">
+                  <svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M13.67 4.31 Q16.00 0.49 18.33 4.31 Q22.25 2.17 22.36 6.64 Q26.83 6.75 24.69 10.67 Q28.51 13.00 24.69 15.33 Q26.83 19.25 22.36 19.36 Q22.25 23.83 18.33 21.69 Q16.00 25.51 13.67 21.69 Q9.75 23.83 9.64 19.36 Q5.17 19.25 7.31 15.33 Q3.49 13.00 7.31 10.67 Q5.17 6.75 9.64 6.64 Q9.75 2.17 13.67 4.31 Z" />
+                    <circle cx="16" cy="13" r="6.4" />
+                    <path d="M12.9 13.2l2.1 2.2 4.3-4.6" />
+                    <path d="M10.8 21.8 8.3 27.6l3.3-1.2 2.2 2.8 1.5-5.6" />
+                    <path d="M21.2 21.8 23.7 27.6l-3.3-1.2-2.2 2.8-1.5-5.6" />
+                  </svg>
+                </span>
+                <div>
+                  <p class="benefits__item-description">
+                    Гарантия на все виды стоматологических услуг
+                  </p>
+                </div>
+              </article>
+              <article class="benefits__item">
+                <span class="benefits__icon">
+                  <svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M16 3.2 7.2 6.2v7.8c0 5.3 3.7 8.8 8.8 10.6 5.1-1.8 8.8-5.3 8.8-10.6V6.2L16 3.2Z" />
+                    <path d="M16 7.1c2.8 2.6 5.2 5.7 5.2 8.2a5.2 5.2 0 1 1-10.4 0c0-2.5 2.4-5.6 5.2-8.2Z" />
+                    <path d="M16 12.6v5.2M13.4 15.2h5.2" />
+                    <path d="M10.8 22.8 8.2 28.1l3.2-1.1 2.1 2.7 1.7-5.3" />
+                    <path d="M21.2 22.8 23.8 28.1l-3.2-1.1-2.1 2.7-1.7-5.3" />
+                  </svg>
+                </span>
+                <div>
+                  <p class="benefits__item-description">
+                    Обслуживание по ДМС
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
