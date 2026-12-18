@@ -21,11 +21,22 @@ $(function () {
 
   function formatPhone(raw) {
     let digits = raw.replace(/\D/g, "");
+<<<<<<< HEAD
     if (digits.startsWith("7")) {
       digits = digits.slice(1);
     } else if (digits.length === 11 && digits.startsWith("8")) {
       digits = digits.slice(1);
     }
+=======
+    // Поле уже содержит префикс +7 при наборе. Для вставки полного
+    // 11-значного номера также удаляем код страны, но не цифру 10-значного.
+    const hasExplicitCountryCode = /^\s*\+7(?:\D|$)/.test(raw);
+    if (hasExplicitCountryCode && digits.startsWith("7")) {
+      digits = digits.slice(1);
+    }
+    // В поле уже мог быть префикс +7, а вставка могла добавить ещё
+    // полный код страны. Нормализуем оставшийся 11-значный номер отдельно.
+>>>>>>> c13f968 (clean styles)
     if (digits.length === 11 && (digits.startsWith("7") || digits.startsWith("8"))) {
       digits = digits.slice(1);
     }
